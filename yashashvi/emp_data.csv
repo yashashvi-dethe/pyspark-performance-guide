@@ -1,0 +1,11 @@
+emp_id,dept_id,name,age,gender,salary,hire_date
+001,101,john doe,30,male,50000,2015-01-01
+002,102,jane smith,25,female,60000,2016-01-01
+003,103,bob Johnson,35,male,70000,2017-01-01
+004,104,alice brown,28,female,55000,2018-01-01
+005,105,eve Wilson,32,female,65000,2019-01-01
+006,106,charlie Davis,40,male,80000,2020-01-01
+007,107,david Miller,29,male,75000,2021-01-01
+008,108,frank Garcia,31,male,72000,2022-01-01
+009,109,grace Lee,27,female,60000,2023-01-01
+010,110,hannah Kim,33,female,68000,2024-01-01
